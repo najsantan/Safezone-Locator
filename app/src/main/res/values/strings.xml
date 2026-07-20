@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Safezone Locator</string>
+    <string name="hint_enter_location">Enter location</string>
+    <string name="result_default">Nearest Safe Zone will appear here</string>
+</resources>

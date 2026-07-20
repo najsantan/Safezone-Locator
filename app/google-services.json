@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "879923604162",
+    "project_id": "safezone-locater",
+    "storage_bucket": "safezone-locater.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879923604162:android:8072e6f8626164f2a9e95b",
+        "android_client_info": {
+          "package_name": "com.example.safezonelocator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpC-XsTj9Z8yJPJTeC5BCjn8TPtzjx9k0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

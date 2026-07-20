@@ -1,0 +1,4 @@
+- [x] Fix `navigateToZone` in `MainActivity.kt`
+- [x] Update `SafeZoneApp` signature and usage in `MainActivity.kt`
+- [x] Add Navigate button to `SafeZoneApp` UI
+- [x] Verify build
